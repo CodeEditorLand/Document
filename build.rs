@@ -1,5 +1,5 @@
 #[derive(Deserialize)]
-struct Toml {
+struct Manifest {
 	package:Package,
 }
 
@@ -13,7 +13,7 @@ fn main() {
 
 	println!(
 		"cargo:rustc-env=CARGO_PKG_VERSION={}",
-		toml::from_str::<Toml>(&std::fs::read_to_string("Cargo.toml").expect("Cannot Cargo.toml."))
+		toml::from_str::<Manifest>(&std::fs::read_to_string("Cargo.toml").expect("Cannot Cargo.toml."))
 			.expect("Cannot toml.")
 			.package
 			.version
