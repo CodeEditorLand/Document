@@ -8,6 +8,8 @@
 //! ## What it refuses
 //!
 //! - A second entry point: the library holds no `main`.
+//!
+//! Schema index: this file declares its children and holds no definition of its own.
 
 #![allow(
 	non_snake_case,

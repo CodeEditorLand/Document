@@ -43,3 +43,7 @@ targets = [
 	"x86_64-apple-darwin",
 	"aarch64-apple-darwin",
 ]
+
+# Standalone crate: it is not a member of the Land workspace, so it declares
+# itself a workspace root to be buildable on its own.
+[workspace]
