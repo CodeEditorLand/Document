@@ -1,3 +1,16 @@
+//! # Document::Build: bake the crate version
+//!
+//! ## What this is
+//!
+//! Emits `CARGO_PKG_VERSION` from the manifest's own version.
+//!
+//! ## What it refuses
+//!
+//! - A silent manifest: an unreadable or unparsable `Cargo.toml` panics with the
+//!   reason.
+
+use serde::Deserialize;
+
 #[derive(Deserialize)]
 struct Manifest {
 	package:Package,
@@ -21,5 +34,3 @@ fn main() {
 		.version
 	);
 }
-
-use serde::Deserialize;

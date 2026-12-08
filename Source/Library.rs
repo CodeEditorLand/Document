@@ -1,2 +1,22 @@
-#![allow(non_snake_case)]
-pub mod Fn;
+//! # Document: the library target
+//!
+//! ## What this is
+//!
+//! Hosts the module tree for the `Document` binary; the behaviour lives in
+//! `Source/Binary/Document.rs`.
+//!
+//! ## What it refuses
+//!
+//! - A second entry point: the library holds no `main`.
+
+#![allow(
+	non_snake_case,
+	non_camel_case_types,
+	non_upper_case_globals,
+	dead_code,
+	unused_imports,
+	unused_variables,
+	unused_assignments
+)]
+
+pub mod Binary;

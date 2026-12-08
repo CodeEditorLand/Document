@@ -1,6 +1,6 @@
 [[bin]]
 name = "Document"
-path = "Source/Fn/Binary/Document.rs"
+path = "Source/Binary/Document.rs"
 
 [build-dependencies]
 serde = { version = "1.0.228", features = ["derive"] }
@@ -19,6 +19,7 @@ name = "Library"
 path = "Source/Library.rs"
 
 [package]
+build = "Build.rs"
 autobenches = false
 autobins = false
 autoexamples = false
