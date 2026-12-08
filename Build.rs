@@ -6,8 +6,8 @@
 //!
 //! ## What it refuses
 //!
-//! - A silent manifest: an unreadable or unparsable `Cargo.toml` panics with the
-//!   reason.
+//! - A silent manifest: an unreadable or unparsable `Cargo.toml` panics with
+//!   the reason.
 
 use serde::Deserialize;
 
