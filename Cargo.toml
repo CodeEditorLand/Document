@@ -3,16 +3,16 @@ name = "Document"
 path = "Source/Binary/Document.rs"
 
 [build-dependencies]
-serde = { version = "1.0.228", features = ["derive"] }
-toml = { version = "0.9.11" }
+serde = { workspace = true, features = ["derive"] }
+toml = { workspace = true }
 
 [dependencies]
-clap = { version = "4.5.54", features = ["cargo"] }
-proc_use = { version = "0.2.1" }
-rayon = { version = "1.11.0" }
-serde = { version = "1.0.228", features = ["derive"] }
-serde_json = { version = "1.0.149" }
-toml = { version = "0.9.11" }
+clap = { workspace = true, features = ["cargo"] }
+proc_use = { workspace = true }
+rayon = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+toml = { workspace = true }
 
 [lib]
 name = "Library"
