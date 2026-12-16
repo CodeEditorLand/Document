@@ -18,6 +18,9 @@ toml = { workspace = true }
 name = "DocumentLibrary"
 path = "Configuration/Source/Library.rs"
 
+[lints]
+workspace = true
+
 [package]
 build = "Configuration/Build.rs"
 autobenches = false
