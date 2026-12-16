@@ -1,6 +1,6 @@
 [[bin]]
 name = "Document"
-path = "Source/Binary/Document.rs"
+path = "Configuration/Source/Binary/Document.rs"
 
 [build-dependencies]
 serde = { workspace = true, features = ["derive"] }
@@ -16,10 +16,10 @@ toml = { workspace = true }
 
 [lib]
 name = "DocumentLibrary"
-path = "Source/Library.rs"
+path = "Configuration/Source/Library.rs"
 
 [package]
-build = "Build.rs"
+build = "Configuration/Build.rs"
 autobenches = false
 autobins = false
 autoexamples = false
