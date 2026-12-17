@@ -13,7 +13,7 @@
 	unused_variables
 )]
 
-use Document::Assembly;
+use DocumentLibrary::Assembly;
 
 #[test]
 fn Assembly_Graph_Validates() {
