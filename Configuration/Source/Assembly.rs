@@ -17,9 +17,12 @@
 
 Backplane::Element_Assembly! {
 	Name: "Document",
+
 	Materials: [
 		("Document", Notation, "Encode", "file", "text")
 	],
+
 	Requires: [],
+
 	Provides: ["document"],
 }
