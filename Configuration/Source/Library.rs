@@ -22,4 +22,6 @@
 	unused_assignments
 )]
 
+pub mod Assembly;
+
 pub mod Binary;
