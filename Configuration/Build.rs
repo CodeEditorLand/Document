@@ -1,14 +1,3 @@
-#![allow(
-	non_snake_case,
-	non_camel_case_types,
-	non_upper_case_globals,
-	dead_code,
-	unused_imports,
-	unused_variables,
-	unused_assignments,
-	clippy::single_match
-)]
-
 //! # Document::Build: bake the crate version
 //!
 //! ## What this is
@@ -24,6 +13,17 @@
 //!
 //! The manifest read is `Backplane::Environment::Package_Boilerplate`, shared
 //! by every Element build script.
+
+#![allow(
+	non_snake_case,
+	non_camel_case_types,
+	non_upper_case_globals,
+	dead_code,
+	unused_imports,
+	unused_variables,
+	unused_assignments,
+	clippy::single_match
+)]
 
 use Backplane::Build::Build;
 
